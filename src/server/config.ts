@@ -19,7 +19,7 @@ export const DB_PATH = join(LIVE_DIR, 'cortex.db');
 export const BACKUP_DIR = join(DATA_DIR, 'backups');
 export const BACKUP_KEEP = 14;
 
-export const BRAND_DIR = join(home, 'Desktop/Apps/yahav-brand');
+export const BRAND_DIR = join(home, 'Desktop/ai/yahav-brand');
 export const VIDEOS_DIR = join(BRAND_DIR, 'videos');
 // Videos ready to post land here; iCloud Drive brings them to the iPhone.
 export const READY_DIR = join(home, 'Library/Mobile Documents/com~apple~CloudDocs/מוכן לפרסום');

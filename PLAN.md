@@ -59,12 +59,12 @@
 ## 3. שמירת הנתונים
 
 ```
-~/Desktop/Apps/CORTEX/                ← הכול בתיקייה אחת
+~/Desktop/ai/CORTEX/                ← הכול בתיקייה אחת
     src/, scripts/, public/           ← הקוד (מסונכרן ל-iCloud)
     data/live/cortex.db               ← ה-DB הפעיל (מוחרג מ-iCloud)
     data/backups/                     ← גיבוי יומי, 14 אחרונים (מסונכרן ל-iCloud)
     logs/                             ← לוג השרת (מוחרג מ-iCloud)
-~/Desktop/Apps/yahav-brand/
+~/Desktop/ai/yahav-brand/
     videos/<slug>/                    ← נשאר כמו היום; ה-DB מצביע לשם
         meta.json, renders/, script.md, voice.mp3, footage.mp4
     business/receipts/2026/11/        ← קבלות כקבצים
